@@ -2,7 +2,7 @@
 
 v2.0, 2026-08-28 (v1 phases 1-5 shipped 2026-08-27). Governed by SPEC.md; where they
 disagree, SPEC.md wins. One builder session executes one phase, working in
-`C:\Users\nick2\Code\Tabiya` on `main`, no worktree. Read SPEC.md in full - section 10
+`C:\Users\nick2\Code\games\Tabiya` on `main`, no worktree. Read SPEC.md in full - section 10
 for the v2 phases - then your phase here, before touching code. Every convention below
 applies to every phase, v2 included.
 
@@ -5312,7 +5312,7 @@ above.
 
 ## Phase 46 - the number on the live evaluation bar
 
-Goal: Nick, 2026-09-13, after building Simply Chess (`C:\Users\nick2\Code\SimpleChess`),
+Goal: Nick, 2026-09-13, after building Simply Chess (`C:\Users\nick2\Code\games\SimpleChess`),
 whose bar carries the engine's number: the trainer's bar gets the same number. The report
 keeps its words. This reverses half of the phase 23 ruling, which said the live bar carries
 no number; the other half, that verdicts are words and never bare numbers, still stands and
